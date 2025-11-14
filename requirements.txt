@@ -1,0 +1,7 @@
+langchain
+langchain-community
+streamlit
+beautifulsoup4
+langchain-core
+python-dotenv
+langchain-ollama
